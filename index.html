@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anime Explorer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;600;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="/">Anime Explorer</a>
+      <form id="search-form" class="search" role="search">
+        <input id="search-input" type="search" placeholder="Cari anime, misalnya Naruto" aria-label="Cari anime" />
+        <button type="submit">Cari</button>
+      </form>
+    </header>
+
+    <main>
+      <h1 id="heading">Anime terpopuler</h1>
+      <p id="status" class="status" aria-live="polite"></p>
+      <section id="list" class="grid"></section>
+      <nav class="pager">
+        <button id="prev" type="button">Sebelumnya</button>
+        <span id="page-info"></span>
+        <button id="next" type="button">Berikutnya</button>
+      </nav>
+    </main>
+
+    <footer>Data dari <a href="https://kitsu.docs.apiary.io" target="_blank" rel="noopener">Kitsu API</a></footer>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
